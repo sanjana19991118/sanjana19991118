@@ -23,12 +23,13 @@ Here are some ideas to get you started:
 
 
 ###  🛠 Teck Stack 
--  💻 Javascript | ES6 & ES5
--  🌐 HTML5 | CSS | BOOTSTRAP | React.js | Node.js | Express.js
--  🛢  MongoDB | SQL 
+-  💻 Javascript(ES6 & ES5) | Typescript | Python | C# 
+-  🌐 HTML5 | CSS | BOOTSTRAP | D3.js | React.js | Node.js | Express.js
+      .NET, FastAPI
+-  🛢  MongoDB | SQL | PostgreSQL 
 -  🔧  Git | Markdown
 
-### 🤝🏻 Connnect with Me 🔗
+### 🤝🏻 Connect with Me 🔗
 
 
 [LinkedIn](https://www.linkedin.com/in/sanjana-v-9857641a8) |
