@@ -24,8 +24,8 @@ Here are some ideas to get you started:
 
 ###  🛠 Teck Stack 
 -  💻 Javascript(ES6 & ES5) | Typescript | Python | C# 
--  🌐 HTML5 | CSS | BOOTSTRAP | D3.js | React.js | Node.js | Express.js
-      .NET, FastAPI
+-  🌐 HTML5 | CSS | BOOTSTRAP | D3.js | React.js | Node.js | Express.js |
+      .NET | FastAPI
 -  🛢  MongoDB | SQL | PostgreSQL 
 -  🔧  Git | Markdown
 
