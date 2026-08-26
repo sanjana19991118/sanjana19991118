@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 ###  👨🏻‍💻 About Me 
 
-- 🔭 Currently working on Full Stack (MongoDB, Express.js, React.js, Node.js).
+- 🔭 Currently working on Full Stack (JavaScript, TypeScript, .NET, C#, PostgreSQL)
 - 🌱 Learning more about technologies that go into building Full Stack Applications.
 - 😄 Exploring new technologies and developing software solutions.
 - 🕸️ Passionate about developing applications that can provide services to the people.
