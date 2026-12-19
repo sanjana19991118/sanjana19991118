@@ -1,36 +1,28 @@
- ### Hi there 👋 , I'm Sanjana V
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sanjana19991118"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=sanjana19991118&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=sanjana19991118&mode=dark&v=2026-11-11" width="100%" alt="Sanjana v's repositories as an aquarium" />
+</picture></a>
 
-<!--
-**sanjana19991118/sanjana19991118** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=sanjana19991118&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=sanjana19991118&mode=dark&v=2026-11-11" width="100%" alt="About Sanjana v: Aspiring Full stack Developer" />
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-###  👨🏻‍💻 About Me - Full Stack Developer 
+<a href="https://github.com/sanjana19991118/CafeManagement"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=sanjana19991118&i=0&r=CafeManagement&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=sanjana19991118&i=0&r=CafeManagement&mode=dark&v=2026-11-11" width="49%" alt="CafeManagement: " /></picture></a> <a href="https://github.com/sanjana19991118/LLM_chatbot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=sanjana19991118&i=1&r=LLM_chatbot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=sanjana19991118&i=1&r=LLM_chatbot&mode=dark&v=2026-11-11" width="49%" alt="LLM_chatbot: " /></picture></a>
+<a href="https://github.com/sanjana19991118/socket.io"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=sanjana19991118&i=2&r=socket.io&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=sanjana19991118&i=2&r=socket.io&mode=dark&v=2026-11-11" width="49%" alt="socket.io: " /></picture></a> <a href="https://github.com/sanjana19991118/Sanjana_Portfolio_Details"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=sanjana19991118&i=3&r=Sanjana_Portfolio_Details&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=sanjana19991118&i=3&r=Sanjana_Portfolio_Details&mode=dark&v=2026-11-11" width="49%" alt="Sanjana_Portfolio_Details: " /></picture></a>
 
-- 🔭 Software Engineer | Backend & Full-Stack (JavaScript, TypeScript, .NET, Python, FastAPI, PostgreSQL) | Pursuing Master's in AI | Building Production-Ready & AI-Driven Systems.
-- 📊📈Engineered interactive analytics dashboards using React, TypeScript, and D3.js, improving data visibility for engineering teams.
-- 📡📬 Developed backend endpoints with Python (FastAPI) and PostgreSQL, ensuring seamless API integration.
-- 🧩 Software Engineer with 3+ years of experience building end-to-end web applications, backend services, and interactive data interfaces.
-- 🖥️ Currently pursuing a Master's in Artificial Intelligence, focusing on bridging solid full-stack architecture with practical machine learning workflows.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=sanjana19991118&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=sanjana19991118&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, Jupyter Notebook, HTML, TypeScript, Python, CSS" />
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=sanjana19991118&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=sanjana19991118&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-###  🛠 Teck Stack 
--  💻📱 Javascript(ES6 & ES5) | Typescript | Python | C# 
--  🌐⚙️ HTML5 | CSS | BOOTSTRAP | D3.js | React.js | Node.js | Express.js | .NET | FastAPI
--  🛢 🛠️ MongoDB | SQL | PostgreSQL
--  🐳🔧 Docker | Git | GitHub Actions
+<a href="https://github.com/sanjana19991118">GitHub</a> · <a href="https://x.com/Sanjanav1999">X</a>
 
-### 🤝🏻 Connect with Me 🔗
-
-[LinkedIn](https://www.linkedin.com/in/sanjana-v-9857641a8) |
-[GitHub](https://github.com/sanjana19991118) |
-[Email](sanjanav1899@gmail.com)
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sanjana19991118">GitSkins</a></sub>
