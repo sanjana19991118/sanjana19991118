@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-###  👨🏻‍💻 About Me 
+###  👨🏻‍💻 About Me - Full Stack Developer 
 
 - 🔭 Currently working on Full Stack (JavaScript, TypeScript, .NET, C#, PostgreSQL)
 - 🌱 Learning more about technologies that go into building Full Stack Applications.
